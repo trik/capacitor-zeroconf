@@ -10,5 +10,6 @@ CAP_PLUGIN(ZeroConfPlugin, "ZeroConf",
            CAP_PLUGIN_METHOD(stop, CAPPluginReturnPromise);
            CAP_PLUGIN_METHOD(watch, CAPPluginReturnCallback);
            CAP_PLUGIN_METHOD(unwatch, CAPPluginReturnPromise);
+           CAP_PLUGIN_METHOD(close, CAPPluginReturnPromise);
 )
 

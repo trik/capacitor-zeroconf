@@ -138,6 +138,13 @@ public class ZeroConfPlugin: CAPPlugin {
         }
     }
 
+    @objc func close(_ call: CAPPluginCall) {
+        DispatchQueue.main.async {
+            self.implementation.close()
+            call.resolve()
+        }
+    }
+
     fileprivate func jsonifyService(_ netService: NetService) -> NSDictionary {
         var ipv4Addresses: [String] = []
         var ipv6Addresses: [String] = []
